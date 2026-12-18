@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekend Craft — Small Tools, Built for Fun</title>
+<meta name="description" content="Free, offline-first browser tools from Weekend Craft: unit price and currency comparison, an 11-country income tax calculator, and a packing checklist that adapts to your trip.">
+<link rel="canonical" href="https://weekendcraft.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Weekend Craft">
+<meta property="og:description" content="Free, offline-first browser tools: price comparison, income tax across Southeast Asia, and smart packing checklists.">
+<meta property="og:url" content="https://weekendcraft.github.io/">
+<meta name="theme-color" content="#101f2a">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="7f5eeb70-81f0-4015-8618-d9b333a12116"></script>
+<style>
+:root {
+  --navy: #101f2a; --navy-2: #16293a; --ink: #f1f6fb; --muted: #9fb2c8;
+  --lime: #d7fa76; --lime-ink: #1a2408; --line: #24384d; --card: #16293a;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { color-scheme: dark; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--navy); color: var(--ink);
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+.wrap { width: min(1020px, 92vw); margin: 0 auto; }
+header.site {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 22px 0; border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.05rem; }
+.brand img { width: 34px; height: 34px; border-radius: 8px; }
+.brand small { display: block; font-weight: 400; color: var(--muted); font-size: .72rem; }
+header nav a { color: var(--muted); text-decoration: none; font-size: .85rem; margin-left: 18px; }
+header nav a:hover { color: var(--lime); }
+.hero { padding: 64px 0 44px; }
+.hero .kicker {
+  display: inline-block; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--lime); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; margin-bottom: 18px;
+}
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.12; letter-spacing: -.02em; font-weight: 800; }
+h1 em { font-style: normal; color: var(--lime); }
+.hero p.lead { color: var(--muted); margin-top: 14px; max-width: 34rem; line-height: 1.6; font-size: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; padding: 8px 0 60px; }
+a.card {
+  display: block; text-decoration: none; color: var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 22px; transition: transform .15s, border-color .15s;
+}
+a.card:hover { transform: translateY(-3px); border-color: var(--lime); }
+a.card .icon-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+a.card img { width: 44px; height: 44px; border-radius: 10px; }
+a.card .open { color: var(--lime); font-size: .85rem; text-decoration: none; }
+a.card h2 { font-size: 1.12rem; margin-bottom: 8px; }
+a.card p { color: var(--muted); font-size: .88rem; line-height: 1.55; }
+a.card .tag {
+  display: inline-block; margin-top: 14px; font-size: .68rem; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px;
+}
+footer.site {
+  margin-top: auto; border-top: 1px solid var(--line); padding: 20px 0;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+}
+footer.site, footer.site a { color: var(--muted); font-size: .8rem; }
+footer.site a { text-decoration: none; }
+footer.site a:hover { color: var(--lime); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./"><img src="./icon-192.png" alt="Weekend Craft logo"><span>Weekend Craft<small>weekendcraft.github.io</small></span></a>
+    <nav><a href="https://github.com/weekendcraft" target="_blank" rel="noopener">GitHub ↗</a></nav>
+  </header>
+
+  <div class="hero">
+    <span class="kicker">Offline-first · Free · No accounts</span>
+    <h1>Small tools,<br><em>built for weekends.</em></h1>
+    <p class="lead">Every app here runs entirely in your browser — nothing to install, nothing sent to a server. Pick one and go.</p>
+  </div>
+
+  <main class="grid">
+    <a class="card" href="/price-compare/">
+      <div class="icon-row"><img src="/price-compare/icon-192.png" alt="Price Compare icon"><span class="open">Open →</span></div>
+      <h2>Price Compare</h2>
+      <p>Compare two offers across currencies, weights and volumes. Know which pack costs less per kilo, litre or item — with savings broken down.</p>
+      <span class="tag">Shopping · Currency · PWA</span>
+    </a>
+    <a class="card" href="/tax-calculator/">
+      <div class="icon-row"><img src="/tax-calculator/icons/atlas-192.png" alt="Tax Calculator icon"><span class="open">Open →</span></div>
+      <h2>Tax Calculator</h2>
+      <p>Straits Tax Atlas: income tax and take-home pay across 11 Asian countries, payroll modeling included — or work backward from the tax you paid.</p>
+      <span class="tag">Finance · 11 countries · PWA</span>
+    </a>
+    <a class="card" href="/trip-checklist/">
+      <div class="icon-row"><img src="/trip-checklist/icon-192.png" alt="Trip Checklist icon"><span class="open">Open →</span></div>
+      <h2>Trip Checklist</h2>
+      <p>A packing list that adapts to your trip — destination weather, activities, nights and who's going decide what appears. Works fully offline.</p>
+      <span class="tag">Travel · Smart packing · PWA</span>
+    </a>
+  </main>
+
+  <footer class="site wrap">
+    <span>© 2026 Weekend Craft · Open source, MIT-licensed soon™</span>
+    <span><a href="/sitemap.xml">Sitemap</a> · <a href="https://github.com/weekendcraft" target="_blank" rel="noopener">Source code</a></span>
+  </footer>
+</div>
+</body>
+</html>

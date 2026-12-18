@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://weekendcraft.github.io/sitemap.xml
